@@ -1,0 +1,74 @@
+# ===== 编译产物 =====
+build/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.exe
+*.out
+*.gch
+*.pch
+
+# ===== 依赖与中间文件 =====
+*.d
+*.i
+*.s
+*.su
+*.idb
+*.pdb
+*.ilk
+*.exp
+*.map
+
+# ===== CMake / Make 生成物 =====
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.in
+config.log
+config.status
+
+# ===== 测试与覆盖率 =====
+*.gcda
+*.gcno
+*.gcov
+coverage/
+*.profraw
+*.profdata
+Testing/
+
+# ===== 调试与核心转储 =====
+core
+core.*
+vgcore.*
+*.stackdump
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 日志与本地配置 =====
+*.log
+.env
+.env.local
+
+# 保留 build 目录结构
+!build/
+build/*
+!build/.gitkeep
