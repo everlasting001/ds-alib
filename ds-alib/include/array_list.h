@@ -41,7 +41,7 @@ int al_pop(array_list *list, void *out);
 
 /* 按下标读取元素（index 取 [0, last-1]），将数据拷贝到 out。
  * 成功返回 1，失败返回 0。O(1) */
-int al_get(array_list *list, int index, void *out);
+int al_get(const array_list *list, int index, void *out);
 
 /* 按下标修改元素（index 取 [0, last-1]），用 elem 覆盖原值。
  * 成功返回 1，失败返回 0。O(1) */

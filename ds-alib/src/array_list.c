@@ -80,7 +80,7 @@ int al_pop(array_list *list, void *out){
 }
 
 // Get  %From Index%
-int al_get(array_list *list, int index,void *out){
+int al_get(const array_list *list, int index,void *out){
     if(!list || !out || index < 0 || index >= list->last) return 0;
     memcpy(out, al_elem_ptr(list, index), list->elem_size);
     return 1;
