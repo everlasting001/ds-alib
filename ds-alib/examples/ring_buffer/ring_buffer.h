@@ -15,6 +15,6 @@ int rb_write(ring_buffer *rb, unsigned char byte);
 int rb_read(ring_buffer *rb, unsigned char *out);
 int rb_empty(const ring_buffer *rb);
 int rb_full(const ring_buffer *rb);
-size_t rb_size(const ring_buffer *rb);
+int rb_size(const ring_buffer *rb);
 
 #endif
